@@ -735,3 +735,26 @@ body.cursor-ready .cursor-dot,body.cursor-ready .cursor-ring{opacity:1}
   .portfolio-ai-card img { height: clamp(64px, 22vw, 135px); padding: 3px; }
   .portfolio-ai-card .card-pad { padding: 7px; font-size: .75rem; line-height: 1.4; overflow-wrap: anywhere; }
 }
+
+.quote-image {
+  display: grid;
+  align-items: center;
+  scroll-margin-top: var(--navH);
+  min-height: clamp(300px, 40vw, 420px);
+  padding: clamp(18px, 4vw, 42px);
+}
+.quote-image img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+.quote-image blockquote {
+  position: relative;
+  inset: auto;
+  max-width: min(100%, 18em);
+  overflow-wrap: anywhere;
+  font: clamp(22px, 3.8vw, 48px)/1.35 "STXingkai","STKaiti","KaiTi",serif;
+}
+@media print {
+  .quote-image img { height: 100% !important; }
+}
