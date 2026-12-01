@@ -718,7 +718,7 @@ body.cursor-ready .cursor-dot,body.cursor-ready .cursor-ring{opacity:1}
 
 .robotics-awards { scroll-margin-top: 72px; }
 .robotics-award-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.robotics-award > a { display: block; padding: 12px; background: rgba(110, 135, 124, .12); }
+.robotics-award > a, .portfolio-ai-card { display: block; padding: 12px; background: rgba(110, 135, 124, .12); }
 .robotics-award img { display: block; width: 100%; height: clamp(200px, 24vw, 300px); object-fit: contain; }
 .robotics-award h3 { margin: 0 0 .5rem; }
 .robotics-award p { margin: .3rem 0; }
@@ -727,4 +727,11 @@ body.cursor-ready .cursor-dot,body.cursor-ready .cursor-ring{opacity:1}
   .robotics-award-grid { grid-template-columns: 1fr; }
 }
 
-.robotics-awards { padding-top: calc(var(--navH) + clamp(24px, 5vw, 54px)); }
+.portfolio-certificates { padding-top: 0; }
+.portfolio-ai-card { display: block; padding: 0; }
+.portfolio-ai-card img { height: 185px; padding: 10px; }
+@media (max-width: 720px) {
+  .portfolio-ai-certificates { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .portfolio-ai-card img { height: clamp(64px, 22vw, 135px); padding: 3px; }
+  .portfolio-ai-card .card-pad { padding: 7px; font-size: .75rem; line-height: 1.4; overflow-wrap: anywhere; }
+}
