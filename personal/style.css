@@ -758,3 +758,8 @@ body.cursor-ready .cursor-dot,body.cursor-ready .cursor-ring{opacity:1}
 @media print {
   .quote-image img { height: 100% !important; }
 }
+
+#obsidian { scroll-margin-top: var(--navH); }
+@media (min-width: 821px) {
+  .featured-grid.portfolio-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
